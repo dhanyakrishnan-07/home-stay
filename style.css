@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+  background: linear-gradient(135deg, #eef2f3, #8e9eab);
+}
+
+/* LOGIN */
+#loginBox {
+  width: 300px;
+  margin: 120px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+#loginBox input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* APP */
+#app {
+  display: none;
+}
+
+/* BUTTON */
+button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  background: #ff385c;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* CARDS */
+.card {
+  background: white;
+  width: 260px;
+  margin: 15px;
+  display: inline-block;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* BOOKING BOX */
+#bookingBox {
+  background: white;
+  width: 300px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* POPUP */
+#popup {
+  background: green;
+  color: white;
+  width: 200px;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+}
